@@ -1,0 +1,28 @@
+{
+    "manifest_version": 3,
+    "name": "AI 聊天导航",
+    "version": "1.7",
+    "description": "为 Gemini 和 ChatGPT 对话添加悬浮目录导航。",
+    "icons": {
+        "16": "icon16.png",
+        "48": "icon48.png",
+        "128": "icon128.png"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "https://gemini.google.com/*",
+                "https://chatgpt.com/*",
+                "https://chat.openai.com/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "css": [
+                "styles.css"
+            ],
+            "run_at": "document_idle"
+        }
+    ],
+    "permissions": []
+}
