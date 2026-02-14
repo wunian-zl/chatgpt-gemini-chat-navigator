@@ -1,0 +1,4 @@
+notepad .gitignore
+original_icon.*
+*.ps1
+*.py
